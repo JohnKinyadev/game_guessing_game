@@ -1,0 +1,2 @@
+Mushkorr,4,medium
+Mushkorr,2,hard
